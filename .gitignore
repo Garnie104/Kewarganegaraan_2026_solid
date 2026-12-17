@@ -8,7 +8,8 @@
 # sekaligus mencegah node_modules, .next, .env rahasia, dan dev.db ikut ter-upload.
 Tubes website/web-donasi-transparan/
 
-# 2. Keamanan & Environment
+# 2. Keamanan, IDE & Environment
+.vscode/
 .env
 .env.*
 *.tsbuildinfo
@@ -31,4 +32,4 @@ dokumen fix/Poster_Transparansi_Pengelolaan_Donasi.png
 work/test_poster_*
 work/poster_*
 work/*.docx
-work/*.pdf
+work/test_revised.pdf
