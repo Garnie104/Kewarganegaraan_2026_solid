@@ -1,0 +1,34 @@
+# ==============================================================================
+# .gitignore — Arsip Proyek Kewarganegaraan (Kelompok 1)
+# Dibuat agar repo ringan saat pull/push dan tidak mengganggu sub-repo website.
+# ==============================================================================
+
+# 1. Sub-repo website sudah memiliki GitHub sendiri (AhmadGhazaliELFaruqiHsb/web-donasi-transparan)
+# Diabaikan di root agar proses git pull / push pada web-donasi-transparan tidak terganggu,
+# sekaligus mencegah node_modules, .next, .env rahasia, dan dev.db ikut ter-upload.
+Tubes website/web-donasi-transparan/
+
+# 2. Keamanan & Environment
+.env
+.env.*
+*.tsbuildinfo
+*.log
+~$*
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
+
+# 3. File video & audio rekaman berukuran besar (raw 300 MB, 41 MB, 28 MB, dll.)
+*.mp4
+*.mpeg
+*.mov
+*.mkv
+*.avi
+
+# 4. Gambar mentah & file uji coba kompresi berukuran besar di work/ & dokumen fix/
+dokumen fix/Poster_Transparansi_Pengelolaan_Donasi.png
+work/test_poster_*
+work/poster_*
+work/*.docx
+work/*.pdf
